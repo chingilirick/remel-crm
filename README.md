@@ -106,7 +106,8 @@ You do not need to be technical to use Remel CRM. I will:
 
 To ask for a walkthrough, email
 [chingiliricky@gmail.com](mailto:chingiliricky@gmail.com) and tell me what
-your business does.
+your business does. You can also find me on
+[LinkedIn](https://www.linkedin.com/in/chingili-ricky-70a361230/).
 
 ## ⬇️ Installation
 
@@ -192,6 +193,7 @@ practical systems that help small businesses run with less stress and
 more control.
 
 - Email: [chingiliricky@gmail.com](mailto:chingiliricky@gmail.com)
+- LinkedIn: [Chingili Ricky](https://www.linkedin.com/in/chingili-ricky-70a361230/)
 - GitHub: [@chingilirick](https://github.com/chingilirick)
 
 ## 🙏 Credits
